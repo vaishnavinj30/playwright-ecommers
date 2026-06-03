@@ -1,5 +1,5 @@
 import {test, expect} from '@playwright/test'
-import { LoginPage } from '../pages/loginpage'
+import { LoginPage } from '../pages/Loginpage'
 import { HomePage } from '../pages/HomePage'
 
 test( 'AddToCartProduct', async ({page}) => {
